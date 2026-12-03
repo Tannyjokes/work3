@@ -1,0 +1,126 @@
+/* Style 03 - Teal & Yellow */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Merriweather', serif;
+    background-color: #ffd700;
+}
+
+.navbar {
+    background-color: #ff6b6b;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.background {
+    background-color: #4ecdc4;
+}
+
+.logo {
+    color: #fff;
+    margin-right: 20px;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    width: 50%;
+}
+
+.nav-list li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 0 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.nav-list li a:hover {
+    color: #ffe66d;
+}
+
+.rightnav {
+    width: 50%;
+    text-align: right;
+}
+
+#search {
+    width: 50%;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 20px;
+    background-color: #ffe66d;
+    font-size: 14px;
+}
+
+.btn {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 20px;
+    background: none;
+    color: #fff;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #fff;
+    color: #4ecdc4;
+}
+
+.theme-switcher {
+    background-color: #ffd700;
+}
+
+.box-main {
+    max-width: 80%;
+    margin: auto;
+    padding: 50px 0;
+}
+
+.text-big {
+    color: #ff6b6b;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.text-small {
+    color: #333;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+section {
+    background-color: #ffe66d;
+    border-top: 8px solid #ffd700;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+}
+
+.text-footer {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+}

@@ -1,0 +1,115 @@
+/* Style 01 - Purple */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Merriweather', serif;
+    background-color: #f3d9f3;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.background {
+    background: rgb(197, 111, 197);
+    background-blend-mode: darken;
+    background-size: cover;
+}
+
+.logo {
+    color: #fff;
+    margin-right: 20px;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    width: 50%;
+}
+
+.nav-list li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 0 20px;
+}
+
+.nav-list li a:hover {
+    color: #4b0082;
+}
+
+.rightnav {
+    width: 50%;
+    text-align: right;
+}
+
+#search {
+    padding: 5px;
+    width: 50%;
+    border: 2px solid #fff;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.btn {
+    padding: 5px 10px;
+    border: 2px solid #fff;
+    border-radius: 6px;
+    background: none;
+    color: #fff;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #fff;
+    color: rgb(197, 111, 197);
+}
+
+.box-main {
+    max-width: 80%;
+    margin: auto;
+    padding: 50px 0;
+}
+
+.text-big {
+    color: #a020a0;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.text-small {
+    color: #7a1f7a;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.firstsection { background-color: #f3d9f3; }
+.secondsection { background-color: #ebb8f5; }
+.thirdsection { background-color: #fbeefb; }
+
+footer {
+    padding: 15px;
+    text-align: center;
+}
+
+.text-footer {
+    color: #fff;
+    font-size: 14px;
+}

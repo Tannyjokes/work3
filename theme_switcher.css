@@ -1,0 +1,30 @@
+/* Shared by every theme: the row of theme buttons */
+
+.theme-switcher {
+    padding: 12px 0;
+}
+
+.theme-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.theme-buttons button {
+    font-family: 'Merriweather', serif;
+    font-size: 12px;
+    padding: 6px 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: transform 0.15s;
+}
+
+.theme-buttons button:hover {
+    transform: translateY(-2px);
+}
+
+.theme-buttons button:nth-child(1) { background-color: #b208f0; color: #fff; }
+.theme-buttons button:nth-child(2) { background-color: #4e4444; color: #fff; }
+.theme-buttons button:nth-child(3) { background-color: #eaff00; color: #000; }
+.theme-buttons button:nth-child(4) { background-color: #078c05; color: #000; }
